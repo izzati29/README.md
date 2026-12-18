@@ -218,6 +218,25 @@ Command: `rpcinfo -p 192.168.56.102`
 
 The enumeration identified an active Metasploitable 2 target with numerous exposed services. The strongest observed configuration concerns were the successful anonymous FTP login, SMB service identification, and an NFS export of `/` to `*`. These findings demonstrate why services should be limited to required functions and trusted clients. Final conclusions about enumerated accounts, exact service versions, OS-detection confidence, and RPC services should be added from the corresponding captured outputs before submission.
 
+8. Evidence Index
+
+Place the screenshots in the `screenshots/` directory using these filenames:
+
+```text
+screenshots/
+├── target-ip.png
+├── 02-fast-scan.png
+├── 05-ttl-kali.png
+├── 09-ftp-banner.png
+├── 10-anonymous-ftp.png
+├── 11-smb-nse.png
+├── 12-enum4linux-users.png
+├── 12-enum4linux-shares.png
+├── 12-enum4linux-groups.png
+├── 13-nfs-exports.png
+├── 16-version-detection.png
+├── 17-os-detection.png
+└── 19-rpc-info.png
 
 ## References
 
