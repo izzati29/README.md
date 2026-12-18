@@ -44,6 +44,7 @@ The target address `192.168.56.102` was confirmed from the Metasploitable networ
 ### Commands executed
 
 ```text
+![Metasploitable eth0 address] (01-eth0.png)
 Challenge 2  - nmap -F 192.168.56.102
 Challenge 5  - ping 192.168.56.102
 Challenge 9  - nc -nv 192.168.56.102 21
